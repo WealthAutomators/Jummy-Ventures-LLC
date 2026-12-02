@@ -13,7 +13,7 @@ export const testimonials: Testimonial[] = [
     name: "Greg Mallory",
     rating: 5,
     text: "Really happy with the Digital Air Fryer 5.8Qt. 8 cooking presets was the reason I chose it, and it lives up to it. Digital touchscreen is a nice bonus.",
-    location: "Vero Beach, FL",
+    location: "Austin, TX",
   },
   {
     id: "3",
